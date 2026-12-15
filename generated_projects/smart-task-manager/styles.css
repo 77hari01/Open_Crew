@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 80%;
+    margin: 50px auto;
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.input-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.input-section input,
+.input-section select,
+.input-section button {
+    padding: 10px;
+    margin-right: 10px;
+}
+.filter-section button {
+    padding: 10px 20px;
+    margin-right: 10px;
+}
+#taskList {
+    list-style-type: none;
+    padding: 0;
+}
+#taskList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+#taskList li.completed {
+    text-decoration: line-through;
+    color: #888;
+}
+.stats {
+    margin-top: 20px;
+}
+@media (max-width: 768px) {
+    .input-section,
+    .filter-section {
+        flex-direction: column;
+    }
+    .input-section input,
+    .input-section select,
+    .input-section button,
+    .filter-section button {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+}
