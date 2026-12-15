@@ -18,3 +18,8 @@ crewai run
 > **Note:** `custom:<name>` tool references execute `tools/<name>.py` as local
 > Python code when the crew loads. Only run crew projects from sources you
 > trust.
+
+## Change the User Input
+
+- see the crew.jsonc file first
+- see the user_idea and enter what you want to create just enter that
